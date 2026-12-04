@@ -1,0 +1,5 @@
+{
+    "name": "Modules.Imu.Editor",
+    "references": [ "Modules.Imu" ],
+    "includePlatforms": [ "Editor" ]
+}

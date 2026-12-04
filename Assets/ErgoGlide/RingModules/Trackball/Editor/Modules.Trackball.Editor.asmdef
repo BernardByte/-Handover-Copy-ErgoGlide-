@@ -1,0 +1,5 @@
+{
+    "name": "Modules.Trackball.Editor",
+    "references": [ "Modules.Trackball" ],
+    "includePlatforms": [ "Editor" ]
+}

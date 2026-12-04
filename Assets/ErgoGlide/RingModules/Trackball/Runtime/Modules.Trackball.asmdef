@@ -1,0 +1,4 @@
+{
+    "name": "Modules.Trackball",
+    "references": [ "Modules.SerialLink" ]
+}

@@ -1,0 +1,5 @@
+{
+    "name": "Modules.SerialLink.Editor",
+    "references": [ "Modules.SerialLink" ],
+    "includePlatforms": [ "Editor" ]
+}
